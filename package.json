@@ -22,8 +22,8 @@
     "developer-productivity"
   ],
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc --noEmit && NODE_OPTIONS=--max_old_space_size=4096 vite build",
+    "dev": "node init && vite",
+    "build": "node init && vue-tsc --noEmit && NODE_OPTIONS=--max_old_space_size=4096 vite build",
     "preview": "vite preview --port 5050",
     "test": "npm run test:unit",
     "test:unit": "vitest --environment jsdom",
@@ -62,6 +62,7 @@
     "crypto-js": "^4.1.1",
     "date-fns": "^2.29.3",
     "dompurify": "^3.0.6",
+    "dotenv": "^8.2.0",
     "email-normalizer": "^1.0.0",
     "emojilib": "^3.0.10",
     "figlet": "^1.7.0",
@@ -82,6 +83,7 @@
     "monaco-editor": "^0.43.0",
     "naive-ui": "^2.35.0",
     "netmask": "^2.0.2",
+    "node-fetch": "^3.3.2",
     "node-forge": "^1.3.1",
     "oui-data": "^1.0.10",
     "pdf-signature-reader": "^1.4.2",
